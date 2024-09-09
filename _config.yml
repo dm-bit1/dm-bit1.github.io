@@ -12,7 +12,7 @@ title                    : "David Miszczyk / Portfolio Site"
 title_separator          : "-"
 name                     : &name "David Miszczyk"
 description              : &description "personal description"
-url                      : https://dm-bit1.github.io/ # the base hostname & protocol for your site e.g. "https://mmistakes.github.io"
+url                      : https://dm-bit1.github.io # the base hostname & protocol for your site e.g. "https://mmistakes.github.io"
 baseurl                  : "" # the subpath of your site, e.g. "/blog"
 repository               : "academicpages/academicpages.github.io"
 
@@ -26,7 +26,7 @@ author:
   pronouns         : # example: "she/her"  
   bio              : "Contact information"
   location         : "Chicago, Illinois"
-  education        : "BS in Computer Science"
+  employer        : "Bachelor of Science in Computer Science"
   uri              : # URL
   email            : "davidmiszczyk@gmail.com" 
 
