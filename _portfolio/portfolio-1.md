@@ -1,6 +1,6 @@
 ---
 title: "CS 480 Database Systems Project Fall 2023"
-excerpt: "In this project, I designed a full-stack application to carry out vaccination and scheduling it for the University of Illinois in Chicago Hospital.<br/><img src='/images/1g.png'>"
+excerpt: "In this project, I designed a full-stack application to carry out vaccination and scheduling it for the University of Illinois in Chicago Hospital.<br/><img src='/images/1g.PNG'>"
 collection: portfolio
 ---
 
