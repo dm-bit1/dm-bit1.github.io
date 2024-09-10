@@ -32,13 +32,13 @@ Work experience
   
 Skills
 ======
-* Programming Languages
+* Programming Language
   * C/C++, Python, Java, JavaScript, HTML, CSS, SQL
-* Relational Database Management Systems
+* Relational Database Management System
   * MySQL, PostgreSQL, Microsoft SQL Server
-* Operating Systems
-  *Linux, Windows 10 & Previous
-* Cloud Platforms
+* Operating System
+  * Linux, Windows 10 & previous
+* Cloud Platform
   * Microsoft Azure, Amazon Web Services
 * Version Control
   * Git
