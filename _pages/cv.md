@@ -15,29 +15,33 @@ Education
 
 Work experience
 ======
-* Spring 2024: Academic Pages Collaborator
-  * Github University
-  * Duties includes: Updates and improvements to template
-  * Supervisor: The Users
+* Summer 2022: Software Engineering Intern
+  * NextGen General Contracting
+  * Duties includes: Design and maintain a database and a website
+  * Supervisor: Michael Zdeb
 
-* Fall 2015: Research Assistant
-  * Github University
-  * Duties included: Merging pull requests
-  * Supervisor: Professor Hub
+* Fall 2020: Enumerator
+  * U.S. Census Bureau
+  * Duties included: enumerated Chicago residents by completing the Census survey with them
+  * Supervisor: N/A
 
-* Summer 2015: Research Assistant
-  * Github University
-  * Duties included: Tagging issues
-  * Supervisor: Professor Git
+* Apr. 2010 - July 2012: Sales Consultant in Home Theater
+  * Best Buy
+  * Duties included: client service, selling home theater products
+  * Supervisor: Andrew Taylor
   
 Skills
 ======
-* Skill 1
-* Skill 2
-  * Sub-skill 2.1
-  * Sub-skill 2.2
-  * Sub-skill 2.3
-* Skill 3
+* Programming Languages
+  * C/C++, Python, Java, JavaScript, HTML, CSS, SQL
+* Relational Database Management Systems
+  * MySQL, PostgreSQL, Microsoft SQL Server
+* Operating Systems
+  *Linux, Windows 10 & Previous
+* Cloud Platforms
+  * Microsoft Azure, Amazon Web Services
+* Version Control
+  * Git
 
 Publications
 ======
