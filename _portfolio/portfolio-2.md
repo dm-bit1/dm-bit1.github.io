@@ -1,6 +1,6 @@
 ---
 title: "Time Series Forecasting in PyTorch"
-excerpt: "This project takes a deep look into applied machine learning with visualizations of the results.
+excerpt: "This project takes a deep look into applied machine learning with visualizations of the results. Here is a screenshot of the results.
 <br/><img src='/images/NFLX.PNG'>"
 collection: portfolio
 ---
