@@ -7,7 +7,12 @@ redirect_from:
   - /about.html
 ---
 
-This is the home page of my portfolio website that is powered by the [Academic Pages template](https://github.com/academicpages/academicpages.github.io) and hosted on GitHub pages. The purpose of this site is share some of my projects, some of my work experience, education, and more with potential employers or a hiring manager. My resume can be found in the CV page.
+This is the home page of my portfolio website that is powered by the [Academic Pages template](https://github.com/academicpages/academicpages.github.io) and hosted on GitHub pages. The purpose of this site is share some of my projects, some of my work experience, education, and more with potential employers or a hiring manager. My resume can be found in the CV page. 
+
+My interests
+------
+Some of my interests include relational database design and optimization techniques. E.g. normalization, indexing. And, cyber security techniques for databases. E.g. SQL injection prevention techniques.
+Data Analysis including using programming and non-programming tools, e.g. Tableau, Power BI. This includes creating visualizations, e.g. scattler plots, bar plots, histograms, to gain insights from large and multi-feature datasets. Data science, machine learning, artificial intelligence, using large language model in an professional context and more.
 
 For more info
 ------
