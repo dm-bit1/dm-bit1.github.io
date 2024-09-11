@@ -17,17 +17,17 @@ Work experience
 ======
 * Summer 2022: Software Engineering Intern
   * NextGen General Contracting
-  * Duties includes: Design and maintain a database and a website
+  * Duties includes: Designed and maintained a database and a website
   * Supervisor: Michael Zdeb
 
 * Fall 2020: Enumerator
   * U.S. Census Bureau
-  * Duties included: enumerated Chicago residents by completing the Census survey with them
+  * Duties included: Enumerated Chicago residents by completing the Census survey with them
   * Supervisor: N/A
 
 * Apr. 2010 - July 2012: Sales Consultant in Home Theater
   * Best Buy
-  * Duties included: client service, selling home theater products
+  * Duties included: Client service, sold home theater products
   * Supervisor: Andrew Taylor
   
 Skills
