@@ -7,6 +7,8 @@ collection: portfolio
 
 You can view the source code of my project on GitHub by entering this url in your web browser "https://github.com/dm-bit1/Time_Series_Forecasting".
 
+[GitHub](https://github.com/dm-bit1/Time_Series_Forecasting)
+
 This project takes a deep look into applied machine learning. The programming involves using an LSTM regression model in PyTorch for machine learning
 predictions. This project also includes a few different things. 
 First, the code created some custom visualizations of stock prices for the Netflix stock in 2023. 
