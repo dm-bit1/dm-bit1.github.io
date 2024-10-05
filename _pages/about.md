@@ -15,7 +15,7 @@ Some of my interests include relational database design and optimization techniq
 
 My hobbies
 ------
-I love weight training and I even used to work as a personal trainer. I also enjoy gaming, listening to music, driving, playing basketball, going on vacations, preparing healthy food, reading about technology and programming, chatting on the internet and more.
+I love weight training and I used to work as a personal trainer. I also enjoy gaming, listening to music, driving, playing basketball, going on vacations, preparing healthy food, reading about technology and programming, chatting on the internet and more.
 
 For more info
 ------
