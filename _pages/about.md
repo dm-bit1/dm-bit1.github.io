@@ -7,15 +7,15 @@ redirect_from:
   - /about.html
 ---
 
-This is the home page of my portfolio website that is powered by the [Academic Pages template](https://github.com/academicpages/academicpages.github.io) and hosted on GitHub pages. The purpose of this website is share some of my projects, work experience, education, and more with potential employers or a hiring manager. My resume can be found in the resume page in the top menu. 
+This is the home page of my portfolio website that is powered by the [Academic Pages template](https://github.com/academicpages/academicpages.github.io) and hosted on GitHub pages. The purpose of this website is share some of my projects, work experience, education, and more with a potential employer or a hiring manager. My resume can be found in the top menu. 
 
 Professional interests
 ------
-Some of my interests include relational database design and optimization techniques. E.g. normalization, indexing. And, cyber security techniques for databases. E.g. SQL injection prevention techniques. Data Analysis with programming tools, e.g. Python's Pandas & Matplotlib, and non-programmatic tools, e.g. Tableau, Power BI. This includes creating visualizations, e.g. scattler plots, bar plots, histograms, to gain insights from large and multi-feature datasets. Other topics of interest to me are data science, machine learning, artificial intelligence, using large language models in an professional context and more.
+Some of my interests include relational database concepts. E.g. schema design, optimization, normalization, indexing. And, cyber security techniques as it relates to databases. E.g. SQL injection prevention techniques, parameterized queries. And, data analysis with programming, e.g. Pandas and Matplotlib in Python, as well as business intelligence tools without the use of programming, e.g. Tableau, Power BI. I am interested in a variety of visualizations for different purposes, e.g. scattler plots, bar plots, histograms, pie plots and using them to gain insights from large or multi-feature datasets. Other topics of interest are data science, machine learning, artificial intelligence, using large language models to perform a task, e.g. Chat bots, SQL query, write a summary.
 
 My hobbies
 ------
-I love weight training and I used to work as a personal trainer. I also enjoy gaming, listening to music, driving, playing basketball, going on vacations, preparing healthy food, reading about technology and programming, chatting on the internet and more.
+I love weight training. And, I used to work at a gym as a personal trainer which was a lot of fun. And, I enjoy gaming, listening to music, driving, playing basketball, going on vacations, preparing healthy food, reading about technology and programming, chatting on the internet and more.
 
 For more info
 ------
