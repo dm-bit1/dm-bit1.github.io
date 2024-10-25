@@ -9,7 +9,7 @@ redirect_from:
 
 This is the home page of my portfolio website that is powered by the [Academic Pages template](https://github.com/academicpages/academicpages.github.io) and hosted on GitHub pages. The purpose of this website is share some of my engineering projects, work experience, education, and more. My resume can be found in the top menu.
 
-Computer Science Related Tops of Interest
+Computer Science Related Topics of Interest
 ------
 I have some experience with and interest in relational database concepts. Some topics that I have experience with are database schema design, database query optimization, normalization, indexing. And, cyber security as it relates to databases. E.g. SQL injection prevention techniques. 
 
