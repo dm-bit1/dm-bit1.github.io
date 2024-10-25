@@ -7,7 +7,7 @@ redirect_from:
   - /about.html
 ---
 
-This is the home page of my portfolio website that is powered by the [Academic Pages template](https://github.com/academicpages/academicpages.github.io) and hosted on GitHub pages. The purpose of this website is share some of my projects, work experience, education, and more. My resume can be found in the top menu.
+This is the home page of my portfolio website that is powered by the [Academic Pages template](https://github.com/academicpages/academicpages.github.io) and hosted on GitHub pages. The purpose of this website is share some of my engineering projects, work experience, education, and more. My resume can be found in the top menu.
 
 Computer Science Related Tops of Interest
 ------
