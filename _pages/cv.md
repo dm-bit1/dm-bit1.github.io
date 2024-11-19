@@ -15,9 +15,9 @@ Education
 
 Work experience
 ======
-* Summer 2022: Software Engineering Intern
+* June 2019 - August 2022: Full-Stack Software Engineer
   * NextGen General Contracting
-  * Duties includes: Designed and maintained a database and a website
+  * Duties includes: Designed and implemented website and a database server, technical support 
   * Supervisor: Michael Zdeb
 
 * Fall 2020: Enumerator
@@ -27,7 +27,7 @@ Work experience
 
 * Apr. 2010 - July 2012: Sales Consultant in Home Theater
   * Best Buy
-  * Duties included: Client service, sold home theater products
+  * Duties included: Closed sales, assisted clients with home theater products, attached accessories and financing to sales
   * Supervisor: Andrew Taylor
   
 Skills
@@ -36,8 +36,10 @@ Skills
   * C/C++, Python, Java, JavaScript, HTML, CSS, SQL
 * Relational Database Management System
   * MySQL, PostgreSQL, Microsoft SQL Server
+* Business Intelligence Tools
+  * Microsoft Power BI, Tableau
 * Operating System
-  * Linux, Windows 10 & previous
+  * Linux, Windows 11 & previous
 * Cloud Platform
   * Microsoft Azure, Amazon Web Services
 * Version Control
