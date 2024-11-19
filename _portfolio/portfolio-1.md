@@ -1,6 +1,6 @@
 ---
-title: "Final Project for CS 480 Database Systems in Fall 2023"
-excerpt: "In this project, I designed a full-stack application. Here is a screenshot of the application. <br/><img src='/images/nurse1.PNG'>"
+title: "Database Systems Project in Fall 2023"
+excerpt: "In this project, I designed a full-stack application using Python and a MySQL database. Here is a screenshot of the application. <br/><img src='/images/nurse1.PNG'>"
 collection: portfolio
 ---
 
@@ -8,4 +8,4 @@ You can view the source code of my project in the link provided. "https://github
 
 [<i class="fab fa-github" style="color: #00008B;"></i> GitHub](https://github.com/dm-bit1/480_final_project)
 
-In this project, I designed and implemented a system to carry out vaccination and scheduling it for the University of Illinois at Chicago Hospital. The implementation was done using a MySQL database server for data storage. MySQL Workbench was used monitor database activity and testing. There is a file in GitHub that has a relational diagram of the database schema. There is also a folder that has screenshots of the application. I used Python's CustomTkinter to create the graphical user interface. And, I coded a data pipeline to transfer data to the database with the Python MySQL connector. I wrote SQL scripts to inject data to the database and ensure the database updated correctly whenever data was entered through the user interface.
+In this project, I designed and implemented a database system with a graphical user interface for data entry that was used to carry out vaccination scheduling for the University of Illinois at Chicago Hospital. This project was completed to satisfy requirements for the course Database Systems at the prestigious University of Illinois at Chicago. On the database sytem side of things, my implementation included a MySQL database server for data storage. I chose to use MySQL because it has a robust RDBMS that is very fast. I used MySQL Workbench to monitor database activity and debug the application. There is a file in the GitHub repository that has a relational diagram of the database schema that was generated in MySQL Workbench. There is also a folder that has screenshots of the application. On the development side of things, I used Python's CustomTkinter to create the graphical user interface or GUI. And, I coded a data pipeline to transfer data. I.e. the data entered into the GUI was securely transferred to the database. This was accomplished using the Python MySQL connector library which required the login credentials to access the database using Python. On the testing and debugging side of things, I wrote SQL scripts and ran them in MySQL Workbench. This was an efficient way to inject data into the database and I ensured the database updated correctly in Workbench by inspecting the data.

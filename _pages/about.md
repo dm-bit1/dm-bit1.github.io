@@ -1,25 +1,25 @@
 ---
 permalink: /
-title: "My portfolio website shows some of my skills, accomplishments, education and work experiences."
+title: "My Portfolio Website Shows Some of My Skills And Accomplishments."
 author_profile: true
 redirect_from: 
   - /about/
   - /about.html
 ---
 
-This is the home page of my portfolio website that is powered by the [Academic Pages template](https://github.com/academicpages/academicpages.github.io) and hosted on GitHub pages. The purpose of this website is share some of my engineering projects, work experience, education, and more. My resume can be found in the top menu.
+This is the home page of my portfolio website. The purpose of this website is share some of my engineering projects, work experience, education, and other topics of interest. My resume can be found by navigating the the Resume page in the top menu.
 
 Computer Science Related Topics of Interest
 ------
-I have some experience with and interest in relational database concepts. Some topics that I have experience with are database schema design, database query optimization, normalization, indexing. And, cyber security as it relates to databases. E.g. SQL injection prevention techniques. 
+I have some experience with relational database systems and concepts. E.g. database schema design, database query optimization and security practices, normalization, indexing, database security and SQL injection prevention techniques. 
 
-An area of interest is data analysis and visualization by programming, e.g. Pandas and Matplotlib in Python, as well as using business intelligence tools without any programming, e.g. Tableau, Power BI. I have experience using numerous visualizations for different purposes, e.g. scattler plots, bar plots, histograms, pie plots and using them to gain insights from datasets. 
+A key area of interest of mine is data analysis. This includes the creation of data visualizations with programming, e.g. with the use of Pandas and Matplotlib in Python. I also have some experience in creating visualizations of data using business intelligence tools such as Microsoft Power BI and Tableau. I have experience using multiple visualizations for different purposes, e.g. scatter plots, bar plots, histograms, pie plots and using them to gain insights from datasets.
 
-Some other topics of interests for me are data science, machine learning, artificial intelligence, large language models, competitive programming in C++, code optimization and big-O.
+Some other topics of interest of mine are data science, machine learning, artificial intelligence, large language models, competitive programming in C++, code optimization and big-O.
 
 My Hobbies
 ------
-I love weight training. And, I used to work at a gym as a personal trainer which was a lot of fun. In my spare time, I enjoy playing video games, listening to music, driving my car, playing basketball, going on vacations, preparing healthy food, reading about technology and programming, and more.
+I love lifting weights. And, I used to work at a gym as a personal trainer which was a lot of fun. In my free time, I enjoy playing games, listening to music, driving my car, playing basketball, going on vacations, preparing healthy food, reading about technology and programming, and more.
 
 For more info
 ------

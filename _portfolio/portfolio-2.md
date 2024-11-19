@@ -1,6 +1,6 @@
 ---
 title: "Time Series Forecasting in PyTorch"
-excerpt: "This project takes a deep look into applied machine learning with neural networks and visualizations of the results. Here is a screenshot of the results.
+excerpt: "In this project, I decided to take a deeper look into applied machine learning with neural networks and I created visualizations of the results. Here is a screenshot of the from machine learning.
 <br/><img src='/images/NFLX.PNG'>"
 collection: portfolio
 ---
@@ -9,4 +9,4 @@ This source code is in the link provided "https://github.com/dm-bit1/Time_Series
 
 [<i class="fab fa-github" style="color: #00008B;"></i> GitHub](https://github.com/dm-bit1/Time_Series_Forecasting)
 
-This project takes a deep look into applied machine learning. The programming involves using an LSTM regression model in PyTorch for machine learning predictions. This project also includes a few different things. First, the code created some custom visualizations of stock prices for the Netflix stock in 2023. Second, the code applied machine learning techniques to predict stock prices, also known as a regression task, and the results were plotted against the actual price data to check for accuracy.
+This project takes a deep look into applied machine learning. The programming part involved using an LSTM regression model in PyTorch for machine learning predictions. This project also includes a few different things as it relates to stock price data. First, the code included custom visualizations of stock prices for the Netflix stock in 2023. This was accomplished by getting the stock price data from the Yahoo Fiance API and wrangling the data using Pandas. Then, I used Python's MPL Finance to create visualizations as it had a lot of really nice candlestick charts that can be easily viewed in the Jupyer Notebook file. Second, the code used machine learning techniques to predict stock prices. This is known as a regression task. And, the results were plotted against the actual price data to check for accuracy. This was accomplished by creating visualizations using Python's Matplotlib.
