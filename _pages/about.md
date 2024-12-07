@@ -7,7 +7,7 @@ redirect_from:
   - /about.html
 ---
 
-This is the home page of my portfolio website. The purpose of this website is show some of my software engineering projects and my resume to a potential job recruiter or anyone interested. My resume can be found by navigating to the resume page in the top menu. The portfolio page in the top menu shows some software engineering projects I completed recently with a synopsis of each project and GitHub link. To contact me, please send an email to the address shown on the left side of this page under contact information. My LinkedIn profile can be accessed under contact information as well and I can be reached on LinkedIn as well.
+This is the home page of my portfolio website. The purpose of this website is show some of my software engineering projects and my resume to a potential job recruiter or anyone interested. My resume can be found by navigating to the resume page in the top menu. The portfolio page in the top menu shows some software engineering projects I completed recently with a synopsis of each project and GitHub link. To contact me, please send an email to the address shown on the left side of this page under contact information. My LinkedIn profile can be accessed under contact information and I can be reached on LinkedIn as well.
 
 Computer Science Related Topics of Interest
 ------

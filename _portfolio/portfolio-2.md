@@ -1,7 +1,7 @@
 ---
-title: "Time Series Forecasting in PyTorch"
-excerpt: "In this project, I decided to take a deeper look into applied machine learning with neural networks and I created visualizations of the results. Here is a screenshot of the from machine learning.
-<br/><img src='/images/NFLX.PNG'>"
+title: "Time Series Forecasting"
+excerpt: "For this project, I used machine learning to predict stock prices for the Netflix stock and created visualizations of the results. I learned a lot about applied machine learning and neural networks. Here is two screenshots of the app. The first screenshot shows a Yahoo style candlestick chart of the Netflix stock price for the year 2023. The second screenshot shows a chart with the predicted stock prices.
+<br/><img src='/images/stock_price.PNG'> <br/><img src='/images/NFLX.PNG'>"
 collection: portfolio
 ---
 
