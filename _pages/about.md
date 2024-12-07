@@ -1,6 +1,6 @@
 ---
 permalink: /
-title: "My Portfolio Website Shows Some of my Accomplishments."
+title: "About Me"
 author_profile: true
 redirect_from: 
   - /about/
