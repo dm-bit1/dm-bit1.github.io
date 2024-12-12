@@ -15,7 +15,7 @@ I hold a Bachelor of Science in Computer Science. There are many different areas
 
 I have some experience with relational database systems and concepts. I have hands-on experience with the implementation, optimization, testing of database systems. E.g. database schema design using diagrams, database query optimization and security enhancements, database normalization and indexing. This experience has deepened my understanding of the complexity and versatility of databases.
 
-And, I have some experience with data analysis and visualization. In the past, I've used a few different techniques to make compelling data visualizations from numerous data sources. E.g. Matplotlib in Python and other libraries, Power BI, Tableau.
+And, I have some experience with data analysis and visualization. In the past, I've used a few different techniques to make compelling data visualizations from numerous data sources. Some technologies I am familiar with include Matplotlib in Python, Power BI, Tableau.
 
 And, a non-exhaustive list of some interesting topics which I have experience with includes applied machine learning, artificial intelligence, LLMs, programming and code optimization. As it relates to coding experience, I have proficiency in C/C++, Python, Java, JavaScript, HTML, PHP.
 
