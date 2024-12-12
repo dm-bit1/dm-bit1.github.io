@@ -1,6 +1,6 @@
 ---
 title: "Database Systems Project in Fall 2023"
-excerpt: "In this project, I designed a full-stack application for a hospital using Python and a MySQL database. The front-end was completed entirely with Python and the back-end included a MySQL database system and a data pipeline in Python. Here are a couple of screenshots of the application that show the login process for a nurse and scheduling an appointment time for a patient. <br/><img src='/images/nurse1.PNG'> <br/><img src='/images/patient15.PNG'> "
+excerpt: "In this project, I designed a full-stack application for a hospital to allow vaccination and scheduling it using Python and a MySQL database. The front-end was completed entirely with Python and the back-end included a MySQL database system and a data pipeline in Python for database transactions. Here are a couple of screenshots of the application. The first shows the login process for a nurse. The second shows scheduling an appointment time for a patient. <br/><img src='/images/nurse1.PNG'> <br/><img src='/images/patient15.PNG'> "
 collection: portfolio
 ---
 

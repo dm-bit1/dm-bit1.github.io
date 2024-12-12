@@ -1,6 +1,6 @@
 ---
 title: "Time Series Forecasting"
-excerpt: "For this project, I used machine learning to predict stock prices for the Netflix stock and created visualizations of the results. I learned a lot about applied machine learning and neural networks. Here is two screenshots of the app. The first screenshot shows a Yahoo style candlestick chart of the Netflix stock price for the year 2023. The second screenshot shows a chart with the predicted stock prices. You can see the green line that shows the predicted prices and the blue line that shows the actual prices for a comparison of how accurate the machine learning turned out.
+excerpt: "This project used machine learning to predict stock prices for the Netflix stock and created visualizations of the results. It also shows visualiations of the historical stock price data for the Netflix stock in 2023. The historical price data was collected from the Yahoo Fiance API using Python and the data was wrangled using Pandas. The first screenshot shows a Yahoo style candlestick chart of the Netflix stock price for the year 2023. The second screenshot shows a chart with the predicted stock prices that was doing using complex machine learning in Python's PyTorch. You can see the green line that shows the predicted prices and the blue line that shows the actual prices to get a sense of the accuracy.
 <br/><img src='/images/stock_price.PNG'> <br/><img src='/images/NFLX.PNG'>"
 collection: portfolio
 ---
