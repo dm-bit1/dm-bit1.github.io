@@ -9,7 +9,7 @@ redirect_from:
 
 Hello, my name is David and I hold a Bachelor of Science in Computer Science from University of Illinois at Chicago. I'm a software developer, data analyst and a U.S. Citizen located in Chicago, Illinois. This is the home page of my portfolio website. The purpose of this website is to show some of my software engineering projects and my resume to a potential job recruiter or anyone interested. As it relates to software development, I have academic and professional experience working in both the front-end and back-end. I have an enthuasiam for working with data in various formats and programming application logic in the back-end. And, I have a passion for developing robust and efficient user interfaces in the front-end. These emotional characteristics allow me to continually learn about software development and solve whatever problems lie ahead.
 
-My resume can be found by navigating to the resume page in the top menu. Some of the past software engineering projects can be found by navigating to the Portfolio page in the top menu. Each project has it's own GitHub link which shows the source code, screenshots of the app, a READ.md file with a project description.
+My resume can be found by navigating to the resume page in the top menu. Some of my past software engineering projects can be found by navigating to the Portfolio page in the top menu. Each project has it's own GitHub link which shows the source code, screenshots of the app, a READ.md file with a project description.
 
 To contact me, please send an email to the email address shown on the left side of this page under Contact Information. I can be reached on LinkedIn as well and my profile can be acessed under Contact Information.
 
