@@ -15,25 +15,25 @@ Education
 
 Work experience
 ======
-* June 2019 - August 2022: Full-Stack Software Engineer
-  * NextGen General Contracting
-  * Duties includes: Designed and implemented website and a database server, technical support 
-  * Supervisor: Michael Zdeb
+* June 2020 - Present: Full-Stack Software Developer
+  * Ternary Analytics
+  * Duties includes: Developed software with complex back-end systems, designed front-end user interfaces for websites
+  * Founder: Dawid Miszczyk
 
 * Fall 2020: Enumerator
   * U.S. Census Bureau
-  * Duties included: Enumerated Chicago residents by completing the Census survey with them
+  * Duties included: Enumerated Chicago residents
   * Supervisor: N/A
 
 * Apr. 2010 - July 2012: Sales Consultant in Home Theater
   * Best Buy
-  * Duties included: Closed sales, assisted clients with home theater products, attached accessories and financing to sales
-  * Supervisor: Andrew Taylor
+  * Duties included: Accelerated revenue by closing sales, assisted clients with home theater products, attached accessories and financing to sales
+  * Supervisor: A. Taylor
   
 Skills
 ======
 * Programming Language
-  * C/C++, Python, Java, JavaScript, HTML, CSS, SQL
+  * C/C++, Python, Java, JavaScript, HTML, CSS, SQL, Bash, Powershell, PHP
 * Relational Database Management System
   * MySQL, PostgreSQL, Microsoft SQL Server
 * Business Intelligence Tools
