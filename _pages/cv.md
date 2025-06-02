@@ -17,18 +17,18 @@ Work experience
 ======
 * June 2020 - Present: Full-Stack Software Developer
   * Ternary Analytics
-  * Duties includes: Developed software with complex back-end systems, designed front-end user interfaces for websites
+  * Duties includes: Developed software in a front-end and back-end context in numerous languages (e.g. Python, SQL, JavaScript)
   * Founder: Dawid Miszczyk
 
 * Fall 2020: Enumerator
   * U.S. Census Bureau
-  * Duties included: Enumerated Chicago residents
+  * Duties included: Enumerated Chicago residents by completing the Census survey with each resident that was assigned to me by the Department of Commerce
   * Supervisor: N/A
 
 * Apr. 2010 - July 2012: Sales Consultant in Home Theater
   * Best Buy
-  * Duties included: Accelerated revenue by closing sales, assisted clients with home theater products, attached accessories and financing to sales
-  * Supervisor: A. Taylor
+  * Duties included: Accelerated revenue by providing excellent service and closing sales, assisted clients with home theater products, attached accessories to sales and completed credit applications with clients
+  * Supervisor: N/A
   
 Skills
 ======
@@ -39,9 +39,9 @@ Skills
 * Business Intelligence Tools
   * Microsoft Power BI, Tableau
 * Operating System
-  * Linux, Windows 11 & previous
+  * Linux, Windows 11 & previous, Mac
 * Cloud Platform
-  * Microsoft Azure, Amazon Web Services
+  * Microsoft Azure, Amazon Web Services, Google Cloud Platform
 * Version Control
   * Git
   

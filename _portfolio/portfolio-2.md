@@ -1,5 +1,5 @@
 ---
-title: "Time Series Forecasting"
+title: "Time Series Forecasting Project"
 excerpt: "This project used machine learning to predict stock prices for the Netflix stock and created visualizations of the results. It also shows visualiations of the historical stock price data for the Netflix stock in 2023. The historical price data was collected from the Yahoo Fiance API using Python and the data was wrangled using Pandas. The first screenshot shows a Yahoo style candlestick chart of the Netflix stock price for the year 2023. The second screenshot shows a chart with the predicted stock prices that from complex machine learning in Python's PyTorch with an LSTM model. The model was trained with 80% of the stock's open prices. The model was tested with the latter 20% of the prices. That is also the label (target). I.e. close prices for N number of days. In the plot, the green line that shows the test prices which were produced by the model and the blue line that shows the actual prices to get a sense of the model's accuracy.
 <br/><img src='/images/stock_price.PNG'> <br/><img src='/images/NFLX.PNG'>"
 collection: portfolio
