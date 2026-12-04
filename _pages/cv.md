@@ -15,10 +15,10 @@ Education
 
 Work experience
 ======
-* June 2020 - Present: Full-Stack Software Developer
-  * Ternary Analytics
-  * Duties includes: Developed software in a front-end and back-end context in numerous languages (e.g. Python, SQL, JavaScript)
-  * Founder: Dawid Miszczyk
+* January 2024 - Present: Full-Stack Software Developer
+  * Ternary Systems
+  * Duties includes: software development in backend and frontend, i.e. Java, Python, JavaScript, SQL
+  * Founder: David Miszczyk
 
 * Fall 2020: Enumerator
   * U.S. Census Bureau
@@ -34,16 +34,16 @@ Skills
 ======
 * Programming Language
   * C/C++, Python, Java, JavaScript, HTML, CSS, SQL, Bash, Powershell, PHP
-* Relational Database Management System
+* Database Systems
   * MySQL, PostgreSQL, Microsoft SQL Server
 * Business Intelligence Tools
   * Microsoft Power BI, Tableau
-* Operating System
+* Operating Systems
   * Linux, Windows 11 & previous, Mac
 * Cloud Platform
   * Microsoft Azure, Amazon Web Services, Google Cloud Platform
 * Version Control
-  * Git
+  * Git/GitHub
   
 Professional Affiliation
 ======
